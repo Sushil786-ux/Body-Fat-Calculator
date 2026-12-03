@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FB"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Body Fat Calculator"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#172554"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estimate Your Body Fat Percentage"
+            android:textSize="14sp"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gender"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"/>
+
+        <Spinner
+            android:id="@+id/spGender"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="#FFFFFF"
+            android:padding="8dp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Age (Years)"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="15dp"/>
+
+        <EditText
+            android:id="@+id/etAge"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your age"
+            android:inputType="number"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Height (cm)"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="15dp"/>
+
+        <EditText
+            android:id="@+id/etHeight"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Example: 170"
+            android:inputType="numberDecimal"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weight (kg)"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="15dp"/>
+
+        <EditText
+            android:id="@+id/etWeight"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Example: 70"
+            android:inputType="numberDecimal"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Waist Measurement (cm)"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="15dp"/>
+
+        <EditText
+            android:id="@+id/etWaist"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter waist measurement"
+            android:inputType="numberDecimal"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Neck Measurement (cm)"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginTop="15dp"/>
+
+        <EditText
+            android:id="@+id/etNeck"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter neck measurement"
+            android:inputType="numberDecimal"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/hipLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hip Measurement (cm)"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#334155"
+                android:layout_marginTop="15dp"/>
+
+            <EditText
+                android:id="@+id/etHip"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Enter hip measurement"
+                android:inputType="numberDecimal"
+                android:background="#FFFFFF"
+                android:padding="12dp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Calculate Body Fat"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="#2563EB"
+            android:layout_marginTop="25dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="25dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your Body Fat Results"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#172554"
+                android:layout_marginBottom="15dp"/>
+
+            <TextView
+                android:id="@+id/tvBodyFat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Body Fat: -- %"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#2563EB"
+                android:padding="8dp"/>
+
+            <TextView
+                android:id="@+id/tvCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Category: --"
+                android:textSize="16sp"
+                android:textColor="#334155"
+                android:padding="8dp"/>
+
+            <TextView
+                android:id="@+id/tvFatMass"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fat Mass: -- kg"
+                android:textSize="15sp"
+                android:textColor="#334155"
+                android:padding="8dp"/>
+
+            <TextView
+                android:id="@+id/tvLeanMass"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Lean Body Mass: -- kg"
+                android:textSize="15sp"
+                android:textColor="#334155"
+                android:padding="8dp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Reset Calculator"
+            android:textAllCaps="false"
+            android:backgroundTint="#64748B"
+            android:layout_marginTop="18dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Note: Body fat percentage is an estimate using the US Navy circumference method. It is not a medical measurement."
+            android:textColor="#64748B"
+            android:textSize="12sp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="15dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
